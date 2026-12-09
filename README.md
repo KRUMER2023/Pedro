@@ -27,6 +27,7 @@ A lightweight, terminal-based document assistant that turns your `.txt` files in
 - [🚀 Getting Started](#-getting-started)
 - [💬 Usage](#-usage)
 - [⚙️ Configuration](#️-configuration)
+- [🧪 Pipeline Testing & Performance Evaluation](#-pipeline-testing--performance-evaluation)
 - [🔮 Possible Next Steps](#-possible-next-steps)
 
 ---
