@@ -1,0 +1,81 @@
+# NOVA TECH – COMPANY PROFILE AND OPERATIONS
+
+## 1. Company Overview
+
+NovaTech Solutions is a fictional technology company founded in 2019 by Arjun Mehta and Riya Shah. The company is headquartered in Ahmedabad, Gujarat, India. NovaTech initially started as a small software development agency with a team of five employees. Over the years, it expanded into artificial intelligence, cloud computing, and enterprise automation services. As of January 2026, the company has 148 employees distributed across three offices in Ahmedabad, Bengaluru, and Pune.
+
+The company's primary mission is to help small and medium-sized businesses automate repetitive operations using affordable software and artificial intelligence. Its long-term vision is to become a leading provider of AI-powered business automation solutions in the Asia-Pacific region.
+
+## 2. Products and Services
+
+NovaTech currently offers three major products.
+
+The first product is NovaCRM, a customer relationship management platform designed for small businesses. It helps organizations manage customer information, track sales opportunities, automate follow-up emails, and generate sales reports. NovaCRM was officially launched in March 2021 and currently serves approximately 2,400 active business customers.
+
+The second product is NovaFlow, an AI-powered workflow automation platform launched in August 2023. It allows businesses to connect different applications, automate repetitive tasks, and build AI-assisted workflows without writing extensive code. NovaFlow supports integrations with Slack, Google Sheets, Gmail, and PostgreSQL. Its most popular feature is the visual workflow builder, which allows users to connect multiple automation steps through a drag-and-drop interface.
+
+The third product is NovaVision, an experimental computer vision platform introduced in November 2025. It focuses on automated quality inspection in manufacturing industries. The platform analyzes images captured from production lines to identify surface defects, missing components, and packaging errors. Unlike NovaCRM and NovaFlow, NovaVision is currently available only to selected enterprise customers through a private beta program.
+
+## 3. Departments and Leadership
+
+NovaTech operates through four major departments.
+
+The Engineering Department is led by CTO Vikram Desai and consists of 52 employees. It handles backend development, frontend engineering, infrastructure management, and product maintenance.
+
+The Artificial Intelligence Department is managed by Dr. Neha Kapoor and has 24 employees. Its responsibilities include machine learning research, natural language processing, computer vision, and development of generative AI applications.
+
+The Business Development Department is headed by Karan Patel and has 18 employees. It manages client acquisition, partnerships, market research, and business expansion.
+
+The Customer Success Department is led by Priya Nair and has 16 employees. It handles customer onboarding, technical support, product training, and customer retention.
+
+The remaining employees work in finance, human resources, administration, and other operational roles. The CEO of NovaTech is Arjun Mehta, one of the company's original founders.
+
+## 4. Technology Infrastructure
+
+NovaTech uses Python as its primary programming language for backend services and artificial intelligence applications. Its main web applications are developed using React.js, while FastAPI is used to build internal APIs and machine learning inference services.
+
+The company stores transactional data in PostgreSQL and uses Redis for caching and temporary session management. Its machine learning team primarily uses PyTorch and scikit-learn for model development. For vector search and semantic retrieval experiments, the AI department uses Qdrant.
+
+NovaTech hosts its production applications on AWS. Docker is used to package applications and maintain consistent environments across development, testing, and production. GitHub Actions is used for continuous integration and automated deployment workflows.
+
+The company has recently started experimenting with retrieval-augmented generation to build internal knowledge assistants. These assistants retrieve relevant documents from a vector database before passing the retrieved context to a large language model.
+
+## 5. Employee Training and Internship Program
+
+NovaTech runs a structured internship program twice every year, in January and July. Each internship batch typically contains between 12 and 20 students. The internship duration is four months, and interns are assigned to specific engineering or business teams based on their skills.
+
+Software Engineering interns receive a monthly stipend of ₹18,000, while Artificial Intelligence interns receive ₹22,000 per month. Interns working in the Business Development Department receive ₹15,000 per month.
+
+Applicants must have basic programming knowledge, a minimum academic CGPA of 7.0, and at least one completed academic or personal project. The selection process consists of an online aptitude assessment, a technical interview, and a final discussion with the respective department manager.
+
+Outstanding interns may receive a full-time employment offer. However, receiving an internship does not guarantee a permanent job.
+
+## 6. Company Performance and Business Statistics
+
+During the financial year 2024–2025, NovaTech generated total revenue of ₹12.8 crore. NovaCRM contributed ₹5.6 crore, NovaFlow contributed ₹4.7 crore, and consulting services contributed the remaining ₹2.5 crore.
+
+The company reported an annual customer retention rate of 87%. NovaFlow experienced the highest growth among the company's products, with its customer base increasing by 42% compared to the previous financial year.
+
+NovaTech allocated ₹1.6 crore to research and development during FY 2024–2025. Approximately 60% of this budget was allocated to generative AI and natural language processing research, while the remaining amount was distributed between computer vision and traditional machine learning projects.
+
+## 7. Future Roadmap
+
+NovaTech has announced three major development priorities for 2026.
+
+First, the company plans to introduce NovaFlow AI Agents, allowing businesses to create autonomous agents capable of handling multi-step business operations. The initial release is planned for September 2026.
+
+Second, the company intends to expand NovaVision beyond manufacturing quality inspection into agricultural disease detection. A pilot project with five agricultural organizations is scheduled to begin in December 2026.
+
+Third, NovaTech plans to establish a fourth development office in Hyderabad by the end of 2026. The proposed office will initially focus on enterprise AI research and is expected to recruit approximately 30 employees during its first year.
+
+These initiatives are part of NovaTech's broader strategy to transition from traditional software development toward AI-powered enterprise solutions.
+
+## 8. Internal Policies
+
+NovaTech follows a hybrid working policy. Employees are expected to work from the office at least three days per week, while the remaining two working days can be completed remotely with manager approval.
+
+The standard working schedule is Monday to Friday, from 9:30 AM to 6:30 PM. Employees receive 18 paid annual leaves and 10 public holidays each calendar year.
+
+Employees are not permitted to upload confidential company documents, customer records, or proprietary source code to publicly accessible AI platforms without written approval from the Information Security Department.
+
+The company conducts an internal performance review every six months. Performance evaluations consider technical contribution, teamwork, communication, project delivery, and adherence to company policies.
