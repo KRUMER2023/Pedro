@@ -134,10 +134,9 @@ The vectors remain in memory for the lifetime of the running process. Pedro does
 
 When a question arrives, Pedro generates an embedding for it and compares it against the stored document vectors using cosine similarity.
 
-\[
-operatorname{similarity}(A,B)=
-frac{A cdot B}{|A\||B\|}
-\]
+<p align="center">
+  <strong>similarity(A, B) = (A · B) / (|A| × |B|)</strong>
+</p>
 
 The chunks are sorted by similarity score, and the top three are selected as the retrieval context.
 
