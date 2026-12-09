@@ -135,8 +135,8 @@ The vectors remain in memory for the lifetime of the running process. Pedro does
 When a question arrives, Pedro generates an embedding for it and compares it against the stored document vectors using cosine similarity.
 
 \[
-\operatorname{similarity}(A,B)=
-\frac{A \cdot B}{\|A\|\|B\|}
+operatorname{similarity}(A,B)=
+frac{A cdot B}{|A\||B\|}
 \]
 
 The chunks are sorted by similarity score, and the top three are selected as the retrieval context.
@@ -394,7 +394,7 @@ The document was indexed into **41 chunks**, followed by five test queries cover
 
 ### 3. Overall Evaluation
 
-\<details> \<summary>\<strong>Qualitative Performance Scores\</strong>\</summary>
+<details> <summary><strong>Qualitative Performance Scores</strong></summary>
 
 | Evaluation Category         |    Score   |
 | :-------------------------- | :--------: |
@@ -405,7 +405,7 @@ The document was indexed into **41 chunks**, followed by five test queries cover
 | Hallucination Prevention    |    10/10   |
 | **Overall RAG Performance** | **7.5/10** |
 
-\</details>
+</details>
 
 > **Overall Score: 7.5/10** — A qualitative assessment based on five manually tested queries, not a statistically measured benchmark.
 
